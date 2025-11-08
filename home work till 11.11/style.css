@@ -1,0 +1,69 @@
+﻿.profile-card {
+    margin: auto;
+    background-position: center;
+    background-size: cover;
+    border: 10px solid black;
+    height: 500px;
+    width: 300px;
+    border-radius: 50%;
+    box-shadow: 10px 10px 5px gray;
+    background-image: url("car.jpg")
+}
+.middle {
+    text-align: center;
+}
+.button {
+    border: 2px solid red;
+    border-radius: 30%;
+    background-color: deepskyblue;
+}
+button:hover{
+    background-color: lightgreen;
+    text-shadow: 40px 40px 40px gray;
+}
+.banner {
+    background-image: url("טבע.jpg");
+    height: 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.text {
+    background: rgb(192 200 121 / 0.8);
+    padding: 2px;
+    text-align: center;
+}
+.box{
+    height: 200px;
+    width: 300px;
+    background-color: #f9f9f9;
+    border: 2px dashed gray;
+}
+.avatar {
+    background-image: url("car.jpg");
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-size: cover;
+}
+.card{
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: white;
+    font-size: 1.6rem;
+}
+.benner {
+    height: 300px;
+    background-image: url("טבעי.webp");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+.btn {
+    background-image: url("טבע.jpg");
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+}
